@@ -1,5 +1,5 @@
 ﻿# Stage 1: Build the application
-FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 WORKDIR /app
 COPY ["WiserTaskScheduler/WiserTaskScheduler.csproj", "./"]
 
@@ -10,7 +10,7 @@ COPY . .
 RUN dotnet publish -c Release -r linux-x64 -o /app/publish --self-contained
 
 # Stage 2: Build runtime image
-FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
 WORKDIR /app
 
 # Copy the published files from the build stage to the container.

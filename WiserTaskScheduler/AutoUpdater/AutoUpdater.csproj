@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Worker">
 
     <PropertyGroup>
-        <TargetFramework>net9.0</TargetFramework>
+        <TargetFramework>net10.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <UserSecretsId>dotnet-AutoUpdater-E9117816-DA98-4D43-9E8B-FDE0D48F866C</UserSecretsId>
         <OutputType>exe</OutputType>
@@ -15,11 +15,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="GeeksCoreLibrary" Version="5.3.2507.6" />
-        <PackageReference Include="Microsoft.Extensions.Hosting" Version="9.0.7" />
-        <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="9.0.7" />
-        <PackageReference Include="Serilog.AspNetCore" Version="9.0.0"/>
-        <PackageReference Include="SlackNet.AspNetCore" Version="0.16.2" />
+        <PackageReference Include="GeeksCoreLibrary" Version="5.4.2611.1" />
+        <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.15" />
+        <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.15" />
+        <PackageReference Include="Serilog.AspNetCore" Version="10.0.0"/>
+        <PackageReference Include="SlackNet.AspNetCore" Version="0.20.1" />
     </ItemGroup>
 
     <!-- Exclude Publish folder -->
